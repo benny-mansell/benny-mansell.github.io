@@ -20,6 +20,9 @@ export default function Nav() {
             <a href="mailto:bennymansell49@gmail.com">
               <img alt="Email" src="./email.svg" />
             </a>
+            <a href="https://www.youtube.com/@BennyFranksss">
+          <img alt="Youtube" src="./youtube.svg" className="w-12 h-12" />
+            </a>
           </span>
         </div>
         <div className="mt-5">
