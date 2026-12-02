@@ -1,7 +1,51 @@
+"use client"; // NEW: must be the very first line
+
+import { useEffect, useRef, useState } from "react"; // NEW
 import Nav from "../components/Nav";
 import Photo from "../components/Photo";
 
+// NEW: my mixes. title = name shown, src = file in public/music
+const songs = [
+  { title: "If You're Not Really Sure", src: "/music/If You're Not Really Sure.mp3" , image: "/Images/DSC04436 copy.JPG"}, 
+  { title: "That Energy", src: "/music/Lauryn Hill x Skepta + Wizkid - That Energy.mp3", image: "/Images/DSC02534 copy.JPG"},
+  { title: "Lil Wayne x Marsha Ambrosia x Sekko", src: "/music/Mixing Lil Wayne and Indie Drill Over Oakland's Skyline.mp3", image: "/Images/DSC02534 copy.JPG"}, 
+];
+
+// NEW: my character picture, file in public/Images
+const characterSrc = "/Images/DSC02534 copy.JPG";
+
+// NEW: tinker with fonts/style here (Tailwind classes)
+const titleClass = "text-sm font-bold italic tracking-wide text-zinc-100";
+const buttonClass =
+  "px-2 py-1 rounded-lg bg-white-300 text-black-900 font-bold hover:bg-yellow-200";
+
 export default function Photography() {
+  // NEW: player state
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const [current, setCurrent] = useState(0); // which song
+  const [playing, setPlaying] = useState(false); // playing or paused
+
+  // NEW: keeps the audio element in sync with the state above
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    if (playing) {
+      audio.play().catch(() => setPlaying(false));
+    } else {
+      audio.pause();
+    }
+  }, [playing, current]);
+
+  // NEW: next / previous song
+  const next = () => {
+    setCurrent((c) => (c + 1) % songs.length);
+    setPlaying(true);
+  };
+  const prev = () => {
+    setCurrent((c) => (c - 1 + songs.length) % songs.length);
+    setPlaying(true);
+  };
+
   return (
     <div className="w-screen w-full h-full">
       <main className="bg-gradient-to-b from-gray-800 via-gray-700 to-gray-900 flex flex-col md:flex-row h-full min-w-full justify-evenly pb-24">
@@ -87,7 +131,7 @@ export default function Photography() {
             }
             width="800px"
           />
-           <Photo
+          <Photo
             src="/Images/SF Split.jpg"
             content={
               <div className="text-center mt-3">
@@ -131,7 +175,7 @@ export default function Photography() {
               </div>
             }
             width="600px"
-            />
+          />
           <Photo
             src="/Images/Los Roots.jpg"
             content={
@@ -141,7 +185,7 @@ export default function Photography() {
             }
             width="600px"
           />
-           <Photo
+          <Photo
             src="/Images/Ollieboe.jpg"
             content={
               <div className="text-center mt-3">
@@ -150,7 +194,7 @@ export default function Photography() {
             }
             width="600px"
           />
-           <Photo
+          <Photo
             src="/Images/Mojo Trombone.jpg"
             content={
               <div className="text-center mt-3">
@@ -159,7 +203,7 @@ export default function Photography() {
             }
             width="450px"
           />
-           <Photo
+          <Photo
             src="/Images/Miguel and Jesus.jpg"
             content={
               <div className="text-center mt-3">
@@ -195,7 +239,7 @@ export default function Photography() {
             }
             width="450px"
           />
-           <Photo
+          <Photo
             src="/Images/Cornell.jpg"
             content={
               <div className="text-center mt-3">
@@ -276,7 +320,7 @@ export default function Photography() {
             }
             width="600px"
           />
-           <Photo
+          <Photo
             src="/Images/seoul.jpg"
             content={
               <div className="text-center mt-3">
@@ -330,7 +374,7 @@ export default function Photography() {
             }
             width="600px"
           />
-           <Photo
+          <Photo
             src="/Images/ebube beach.jpg"
             content={
               <div className="text-center mt-3">
@@ -384,7 +428,7 @@ export default function Photography() {
             }
             width="450px"
           />
-           <Photo
+          <Photo
             src="/Images/sunday6.jpg"
             content={
               <div className="text-center mt-3">
@@ -405,6 +449,39 @@ export default function Photography() {
         </div>
         
       </main>
+
+      {/* NEW: Song Buddy, fixed to the bottom-left corner */}
+      <div className="fixed bottom-4 left-12 z-50 flex flex-col items-center w-40">
+
+        {/* song name, changes with every song */}
+        <div className="bg-gray-8000/80 rounded-xl px-3 py-2 mb-2 text-center">
+          <p className={titleClass}>
+            {playing ? "♪ " : ""}
+            {songs[current].title}
+          </p>
+        </div>
+
+        {/* character picture: click to play/pause, bounces while playing */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={songs[current].image}
+          alt="Music buddy"
+          onClick={() => setPlaying(!playing)}
+          className={`w-28 h-auto cursor-pointer ${playing ? "animate-bounce" : ""}`}
+        />
+
+        {/* buttons */}
+        <div className="flex gap-2 mt-2">
+          <button onClick={prev} className={buttonClass}>⏮</button>
+          <button onClick={() => setPlaying(!playing)} className={buttonClass}>
+            {playing ? "⏸" : "▶"}
+          </button>
+          <button onClick={next} className={buttonClass}>⏭</button>
+        </div>
+
+        {/* hidden audio player; when a song ends it moves to the next */}
+        <audio ref={audioRef} src={songs[current].src} onEnded={next} />
+      </div>
     </div>
-  )
+  );
 }
