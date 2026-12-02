@@ -17,6 +17,12 @@ const videos = [
       "Focused on pacing and getting a story across in a quick timeframe. Used the product to connect the actors and highlight the timeless joy of tag. Shot on VIXIA HF R300 camcorder.",
   },
   {
+  title: "Living Frames From Around The World",
+    date: "2025-10-10",
+    src: "https://benny-files-100.s3.us-east-1.amazonaws.com/Living+Frames+From+Around+The+World+P.1+(Gosh).mp4",
+    description: ""
+  },
+  {
     title: "NEW BALANCE SPEC",
     date: "2025-10-01",
     src: "https://benny-files-100.s3.us-east-1.amazonaws.com/NEW+BALANCE+SPEC.mov",
