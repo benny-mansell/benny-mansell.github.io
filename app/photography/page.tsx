@@ -6,18 +6,26 @@ import Photo from "../components/Photo";
 
 // NEW: my mixes. title = name shown, src = file in public/music
 const songs = [
-  { title: "If You're Not Really Sure", src: "/music/If You're Not Really Sure.mp3" , image: "/Images/DSC04436 copy.JPG"}, 
-  { title: "That Energy", src: "/music/Lauryn Hill x Skepta + Wizkid - That Energy.mp3", image: "/Images/DSC02534 copy.JPG"},
-  { title: "Lil Wayne x Marsha Ambrosia x Sekko", src: "/music/Mixing Lil Wayne and Indie Drill Over Oakland's Skyline.mp3", image: "/Images/DSC02534 copy.JPG"}, 
+  {
+    title: "If You're Not Really Sure",
+    src: "/music/If You're Not Really Sure.mp3",
+    image: "/Images/DSC04436 copy.JPG",
+  },
+  {
+    title: "That Energy",
+    src: "/music/Lauryn Hill x Skepta + Wizkid - That Energy.mp3",
+    image: "/Images/DSC02534 copy.JPG",
+  },
+  {
+    title: "Lil Wayne x Marsha Ambrosia x Sekko",
+    src: "/music/Mixing Lil Wayne and Indie Drill Over Oakland's Skyline.mp3",
+    image: "/Images/DSC02534 copy.JPG",
+  },
 ];
 
-// NEW: my character picture, file in public/Images
-const characterSrc = "/Images/DSC02534 copy.JPG";
-
-// NEW: tinker with fonts/style here (Tailwind classes)
-const titleClass = "text-sm font-bold italic tracking-wide text-zinc-100";
+const titleClass = "text-xs font-bold italic tracking-wide text-zinc-100";
 const buttonClass =
-  "px-2 py-1 rounded-lg bg-white-300 text-black-900 font-bold hover:bg-yellow-200";
+  "px-2 py-1 rounded-lg text-white font-bold hover:text-yellow-200";
 
 export default function Photography() {
   // NEW: player state
@@ -49,7 +57,6 @@ export default function Photography() {
   return (
     <div className="w-screen w-full h-full">
       <main className="bg-gradient-to-b from-gray-800 via-gray-700 to-gray-900 flex flex-col md:flex-row h-full min-w-full justify-evenly pb-24">
-        
         {/* Navigation Section */}
         <div className="flex flex-col md:w-80 shrink-0">
           <Nav />
@@ -57,7 +64,6 @@ export default function Photography() {
 
         {/* Photo Gallery Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[832px] max-w-full">
-
           <Photo
             src="/Images/Cefalu Water Edit copy.jpg"
             content={
@@ -65,9 +71,7 @@ export default function Photography() {
                 <h2 className="text-2xl font-bold text-zinc-100">
                   Cefalù, Sicily
                 </h2>
-                <p className="text-zinc-100 text-sm italic mt-1">
-                  
-                </p>
+                <p className="text-zinc-100 text-sm italic mt-1"></p>
               </div>
             }
             width="600px"
@@ -77,7 +81,9 @@ export default function Photography() {
             src="/Images/Lake Merrit Sun.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Oakland, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Oakland, CA
+                </h2>
                 <p className="text-zinc-100 text-sm italic mt-2"></p>
               </div>
             }
@@ -88,7 +94,9 @@ export default function Photography() {
             src="/Images/Miles at Yuba.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Yuba River, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Yuba River, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -98,7 +106,9 @@ export default function Photography() {
             src="/Images/Jaca Rock.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Jaca, Spain</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Jaca, Spain
+                </h2>
               </div>
             }
             width="600px"
@@ -108,7 +118,9 @@ export default function Photography() {
             src="/Images/Toros.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Madrid, Spain</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Madrid, Spain
+                </h2>
               </div>
             }
             width="600px"
@@ -117,7 +129,9 @@ export default function Photography() {
             src="/Images/Haight.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">San Francisco, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  San Francisco, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -126,7 +140,9 @@ export default function Photography() {
             src="/Images/Fen in Tangier.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Tangier, Morocco</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Tangier, Morocco
+                </h2>
               </div>
             }
             width="800px"
@@ -135,7 +151,9 @@ export default function Photography() {
             src="/Images/SF Split.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">San Francisco, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  San Francisco, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -144,7 +162,9 @@ export default function Photography() {
             src="/Images/Mbire Hooping.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Berkeley, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Berkeley, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -153,7 +173,9 @@ export default function Photography() {
             src="/Images/Dante in Cefalú.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Cefalú, Italy</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Cefalú, Italy
+                </h2>
               </div>
             }
             width="600px"
@@ -162,7 +184,9 @@ export default function Photography() {
             src="/Images/Jorja.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">San Francisco, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  San Francisco, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -171,7 +195,9 @@ export default function Photography() {
             src="/Images/Boys at Pellegrino.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Palermo, Italy</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Palermo, Italy
+                </h2>
               </div>
             }
             width="600px"
@@ -180,7 +206,9 @@ export default function Photography() {
             src="/Images/Los Roots.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Oakland, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Oakland, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -189,7 +217,9 @@ export default function Photography() {
             src="/Images/Ollieboe.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Russian River, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Russian River, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -198,7 +228,9 @@ export default function Photography() {
             src="/Images/Mojo Trombone.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Amherst, MA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Amherst, MA
+                </h2>
               </div>
             }
             width="450px"
@@ -207,7 +239,9 @@ export default function Photography() {
             src="/Images/Miguel and Jesus.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Amherst, MA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Amherst, MA
+                </h2>
               </div>
             }
             width="450px"
@@ -216,7 +250,9 @@ export default function Photography() {
             src="/Images/Jadybo and Karma.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Oakland, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Oakland, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -225,7 +261,9 @@ export default function Photography() {
             src="/Images/Kieran Beach.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -234,7 +272,9 @@ export default function Photography() {
             src="/Images/Mbire Rooftop.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -252,7 +292,9 @@ export default function Photography() {
             src="/Images/Gianni SDP.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Amherst, MA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Amherst, MA
+                </h2>
               </div>
             }
             width="450px"
@@ -261,7 +303,9 @@ export default function Photography() {
             src="/Images/badlands.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Badlands, SD</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Badlands, SD
+                </h2>
               </div>
             }
             width="600px"
@@ -270,7 +314,9 @@ export default function Photography() {
             src="/Images/yellowstone.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Yellowstone, WY</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Yellowstone, WY
+                </h2>
               </div>
             }
             width="600px"
@@ -279,7 +325,9 @@ export default function Photography() {
             src="/Images/beavervalley.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Yellowstone, WY</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Yellowstone, WY
+                </h2>
               </div>
             }
             width="600px"
@@ -297,7 +345,9 @@ export default function Photography() {
             src="/Images/arjuna.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Oakland, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Oakland, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -306,7 +356,9 @@ export default function Photography() {
             src="/Images/stoplight.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -315,7 +367,9 @@ export default function Photography() {
             src="/Images/kormex2.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -324,7 +378,9 @@ export default function Photography() {
             src="/Images/seoul.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -333,7 +389,9 @@ export default function Photography() {
             src="/Images/moroccoflag.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Tangier, Morocco</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Tangier, Morocco
+                </h2>
               </div>
             }
             width="600px"
@@ -342,7 +400,9 @@ export default function Photography() {
             src="/Images/salamanca.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Salamanca, Spain</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Salamanca, Spain
+                </h2>
               </div>
             }
             width="600px"
@@ -351,7 +411,9 @@ export default function Photography() {
             src="/Images/asilahbench.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Asilah, Morocco</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Asilah, Morocco
+                </h2>
               </div>
             }
             width="600px"
@@ -360,7 +422,9 @@ export default function Photography() {
             src="/Images/cinqueterra.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Cinqueterra, Italy</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Cinqueterra, Italy
+                </h2>
               </div>
             }
             width="600px"
@@ -369,7 +433,9 @@ export default function Photography() {
             src="/Images/sf gang.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">San Francisco, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  San Francisco, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -378,7 +444,9 @@ export default function Photography() {
             src="/Images/ebube beach.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -387,7 +455,9 @@ export default function Photography() {
             src="/Images/sunday1.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -396,7 +466,9 @@ export default function Photography() {
             src="/Images/sunday2.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -405,7 +477,9 @@ export default function Photography() {
             src="/Images/sunday3.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -414,7 +488,9 @@ export default function Photography() {
             src="/Images/sunday4.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -423,7 +499,9 @@ export default function Photography() {
             src="/Images/sunday5.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="450px"
@@ -432,7 +510,9 @@ export default function Photography() {
             src="/Images/sunday6.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Los Angeles, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Los Angeles, CA
+                </h2>
               </div>
             }
             width="600px"
@@ -441,23 +521,26 @@ export default function Photography() {
             src="/Images/orange whip.jpg"
             content={
               <div className="text-center mt-3">
-                <h2 className="text-2xl font-bold text-zinc-100">Oakland, CA</h2>
+                <h2 className="text-2xl font-bold text-zinc-100">
+                  Oakland, CA
+                </h2>
               </div>
             }
             width="450px"
           />
         </div>
-        
       </main>
 
       {/* NEW: Song Buddy, fixed to the bottom-left corner */}
-      <div className="fixed bottom-4 left-12 z-50 flex flex-col items-center w-40">
-
+      <div className="fixed bottom-4 left-0 z-50 hidden md:flex flex-col items-center w-40">
         {/* song name, changes with every song */}
-        <div className="bg-gray-8000/80 rounded-xl px-3 py-2 mb-2 text-center">
+        <div
+          className={`bg-gray-8000/80 rounded-xl px-3 w-28 mb-2 text-center ${
+            playing ? "animate-bounce mb-6" : ""
+          }`}
+        >
           <p className={titleClass}>
-            {playing ? "♪ " : ""}
-            {songs[current].title}
+            {playing ? "♪ " : ""} {songs[current].title}
           </p>
         </div>
 
@@ -467,16 +550,22 @@ export default function Photography() {
           src={songs[current].image}
           alt="Music buddy"
           onClick={() => setPlaying(!playing)}
-          className={`w-28 h-auto cursor-pointer ${playing ? "animate-bounce" : ""}`}
+          className={`w-28 h-auto cursor-pointer ${
+            playing ? "animate-bounce" : ""
+          }`}
         />
 
         {/* buttons */}
         <div className="flex gap-2 mt-2">
-          <button onClick={prev} className={buttonClass}>⏮</button>
+          <button onClick={prev} className={buttonClass}>
+            ⏮
+          </button>
           <button onClick={() => setPlaying(!playing)} className={buttonClass}>
             {playing ? "⏸" : "▶"}
           </button>
-          <button onClick={next} className={buttonClass}>⏭</button>
+          <button onClick={next} className={buttonClass}>
+            ⏭
+          </button>
         </div>
 
         {/* hidden audio player; when a song ends it moves to the next */}
