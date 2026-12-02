@@ -3,8 +3,8 @@ import React from "react";
 
 export default function Nav() {
   return (
-    <div className="mt-10 mb-10 lg:mt-64">
-      <div className="flex flex-col items-center justify-between h-16">
+    <div className="mt-10 mb-10 md:mt-64 w-full md:w-80 shrink-0">
+      <div className="flex flex-col items-center justify-between h-auto md:h-16">
         <div className="flex flex-col justify-center items-center py-2 text-m text-zinc-100">
           <span className="text-4xl font-bold text-white p-5 text-center">
             <a href="/">BENNY MANSELL </a>

@@ -84,11 +84,11 @@ videos.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 export default function Home() {
   return (
     <div className="w-screen w-full h-full">
-      <main className="bg-gradient-to-b from-gray-800 via-gray-700 to-gray-900 flex flex-col lg:flex-row h-full min-w-full justify-evenly pb-24">
-        <div className="flex flex-col">
+      <main className="bg-gradient-to-b from-gray-800 via-gray-700 to-gray-900 flex flex-col md:flex-row h-full min-w-full justify-evenly pb-24">
+        <div className="flex flex-col md:w-80 shrink-0">
           <Nav />
         </div>
-        <div className="columns-1 lg:columns-2 items-center">
+        <div className="columns-1 lg:columns-2 items-center lg:w-[832px] max-w-full">
           {videos.map((video, idx) => (
             <Video
               key={idx}

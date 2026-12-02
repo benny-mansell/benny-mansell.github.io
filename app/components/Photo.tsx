@@ -10,7 +10,7 @@ const Photo = ({ src, content, width }: PhotoProps) => {
   return (
     <div className="relative flex flex-col lg:flex-row items-center py-2">
       <div className="relative group">
-        <img src={src} alt="Photo" width={width} height={600} className="rounded-lg shadow-md" />
+        <img src={src} alt="Photo" style={{ maxWidth: width }} className="w-full h-auto rounded-lg shadow-md" />
         {content && <div className="mt-4 text-center">{content}</div>}
       </div>
     </div>

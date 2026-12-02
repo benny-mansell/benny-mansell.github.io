@@ -4,15 +4,15 @@ import Photo from "../components/Photo";
 export default function Photography() {
   return (
     <div className="w-screen w-full h-full">
-      <main className="bg-gradient-to-b from-gray-800 via-gray-700 to-gray-900 flex flex-col lg:flex-row h-full min-w-full justify-evenly pb-24">
+      <main className="bg-gradient-to-b from-gray-800 via-gray-700 to-gray-900 flex flex-col md:flex-row h-full min-w-full justify-evenly pb-24">
         
         {/* Navigation Section */}
-        <div className="flex flex-col">
+        <div className="flex flex-col md:w-80 shrink-0">
           <Nav />
         </div>
 
         {/* Photo Gallery Section */}
-        <div className="grid grid-cols-2 gap-6 p-8 place-items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[832px] max-w-full">
 
           <Photo
             src="/Images/Cefalu Water Edit copy.jpg"

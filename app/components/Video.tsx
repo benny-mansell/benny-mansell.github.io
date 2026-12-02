@@ -12,7 +12,7 @@ const Video = ({ src, content }: { src: string; content: any }) => {
         onMouseLeave={() => setIsHovered(false)}
       >
         <video
-          className="w-[400px] h-[225px] max-w-screen aspect-video"
+          className="w-[500px] h-[250px] max-w-screen aspect-video"
           src={src}
           aria-labelledby="videoTitle"
           controls={isHovered} // Only show controls on hover
