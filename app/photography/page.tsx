@@ -9,7 +9,7 @@ const songs = [
   {
     title: "If You're Not Really Sure",
     src: "/music/If You're Not Really Sure.mp3",
-    image: "/Images/Website DJ Shot 3.jpg",
+    image: "/Images/spin.jpg",
   },
   {
     title: "That Energy",
@@ -63,7 +63,7 @@ export default function Photography() {
         </div>
 
         {/* Photo Gallery Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[1034px] max-w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[980px] max-w-full">
           <Photo
             src="/Images/Cefalu Water Edit copy.jpg"
             content={
