@@ -9,12 +9,12 @@ const songs = [
   {
     title: "If You're Not Really Sure",
     src: "/music/If You're Not Really Sure.mp3",
-    image: "/Images/DSC04436 copy.JPG",
+    image: "/Images/Website DJ Shot 3.jpg",
   },
   {
     title: "That Energy",
     src: "/music/Lauryn Hill x Skepta + Wizkid - That Energy.mp3",
-    image: "/Images/DSC02534 copy.JPG",
+    image: "/Images/Website DJ Shot 2.jpg",
   },
   {
     title: "Lil Wayne x Marsha Ambrosia x Sekko",
@@ -63,7 +63,7 @@ export default function Photography() {
         </div>
 
         {/* Photo Gallery Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[832px] max-w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[1034px] max-w-full">
           <Photo
             src="/Images/Cefalu Water Edit copy.jpg"
             content={
