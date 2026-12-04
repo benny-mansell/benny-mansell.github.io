@@ -63,7 +63,7 @@ export default function Photography() {
         </div>
 
         {/* Photo Gallery Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[980px] max-w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center lg:w-[960px] max-w-full">
           <Photo
             src="/Images/Cefalu Water Edit copy.jpg"
             content={
@@ -364,7 +364,7 @@ export default function Photography() {
             width="600px"
           />
           <Photo
-            src="/Images/kormex2.jpg"
+            src="/Images/mexico.jpg"
             content={
               <div className="text-center mt-3">
                 <h2 className="text-2xl font-bold text-zinc-100">
